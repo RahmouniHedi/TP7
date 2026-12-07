@@ -1,0 +1,11 @@
+# IDE and generated build output
+**/.idea/
+**/target/
+**/build/
+**/.gradle/
+**/.git-preserve/
+calculatrice-spring-cloud/TP4_SpringCloud_Eureka_Gateway_AmalABID_v4.pdf
+calculatrice-spring-cloud/.gitmodules
+
+# Local logs
+*.log

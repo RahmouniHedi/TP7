@@ -1,0 +1,11 @@
+### Refresh calcul-service instance 1 (8081)
+POST http://localhost:8081/actuator/refresh
+Accept: application/json
+
+### Refresh calcul-service instance 2 (8083)
+POST http://localhost:8083/actuator/refresh
+Accept: application/json
+
+### Refresh historique-service (8082)
+POST http://localhost:8082/actuator/refresh
+Accept: application/json

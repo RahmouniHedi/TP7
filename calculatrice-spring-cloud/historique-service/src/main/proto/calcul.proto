@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+option java_multiple_files = true;
+option java_package = "com.exemple.calcul.grpc";
+option java_outer_classname = "CalculProto";
+
+package calcul;
+
+service Calcul {
+  rpc Calculer (CalculRequest) returns (CalculReponse);
+  rpc Table (CalculRequest) returns (stream CalculReponse);
+}
+
+message CalculRequest {
+  string operateur = 1; // somme, soustraction, produit ou division
+  int32 a = 2;
+  int32 b = 3;
+}
+
+message CalculReponse {
+  string operateur = 1;
+  int32 a = 2;
+  int32 b = 3;
+  double resultat = 4;
+  int32 port = 5;
+}
